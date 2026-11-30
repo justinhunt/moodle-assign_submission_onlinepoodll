@@ -50,7 +50,7 @@ function assignsubmission_onlinepoodll_pluginfile($course, $cm, context $context
     $assign = new assign($context, $cm, $course);
 	
 	//back image is a special case
-	if(!($itemid==0 && $filearea=constants::M_WB_FILEAREA)){
+	if(!($itemid==0 && $filearea==constants::M_WB_FILEAREA)){
 
 		$record = $DB->get_record('assign_submission', array('id'=>$itemid), 'userid, assignment, groupid', MUST_EXIST);
 		$userid = $record->userid;

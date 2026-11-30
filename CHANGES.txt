@@ -1,5 +1,9 @@
 Change List
 =========
+Unreleased
+- Fixed db/install.xml to match XMLDB editor output (removed legacy NEXT/PREVIOUS attributes), so core plugin checks pass (#8)
+- Fixed comparison typo in pluginfile access check for the whiteboard background image
+
 3.1.14 (Build 2025042500)
 Moodle 5.0 and PHP 8.4 support
 
